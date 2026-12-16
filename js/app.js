@@ -12,18 +12,21 @@ import {
   promptSize,
   readStat,
 } from "./review.js"
+import { verbs } from "./verbs.js"
 
 const STORAGE_KEY = "srb.review.v1"
 
 const view = document.querySelector("#view")
 const nav = document.querySelector("#nav")
 const live = document.querySelector("#live")
+const sectionAll = document.querySelector("#section-all")
+const sectionVerbs = document.querySelector("#section-verbs")
 
 const state = {
   view: viewFromHash(),
   phase: "front",
   card: null,
-  query: "",
+  queries: { words: "", verbs: "" },
   store: loadStore(),
 }
 
@@ -42,7 +45,26 @@ function init() {
 
 function viewFromHash() {
   const hash = location.hash.replace(/^#/, "").replace(/\/$/, "")
-  return hash === "/words" ? "words" : "cards"
+  if (hash === "/words") return "words"
+  if (hash === "/verbs") return "verbs"
+  if (hash === "/verbs/words") return "verb-words"
+  return "cards"
+}
+
+function isVerbSection() {
+  return state.view === "verbs" || state.view === "verb-words"
+}
+
+function isPractice() {
+  return state.view === "cards" || state.view === "verbs"
+}
+
+function activePool() {
+  return isVerbSection() ? verbs : dictionary
+}
+
+function cardInPool(card) {
+  return Boolean(card && activePool().some((word) => word.id === card.word.id))
 }
 
 function loadStore() {
@@ -62,7 +84,7 @@ function saveStore() {
 }
 
 function deal() {
-  const word = pickWord(dictionary, state.store.stats, state.store.lastId)
+  const word = pickWord(activePool(), state.store.stats, state.store.lastId)
   state.card = { word, direction: pickDirection(state.store.directionSlot) }
   state.phase = "front"
   state.store.lastId = word.id
@@ -70,13 +92,13 @@ function deal() {
 }
 
 function reveal() {
-  if (state.view !== "cards" || state.phase !== "front" || !state.card) return
+  if (!isPractice() || state.phase !== "front" || !state.card) return
   state.phase = "back"
   render()
 }
 
 function answer(isCorrect) {
-  if (state.view !== "cards" || state.phase !== "back" || !state.card) return
+  if (!isPractice() || state.phase !== "back" || !state.card) return
   const { word } = state.card
   state.store.stats[word.id] = applyAnswer(state.store.stats[word.id], isCorrect)
   state.store.directionSlot = nextDirectionSlot(state.store.directionSlot)
@@ -86,7 +108,7 @@ function answer(isCorrect) {
 
 function onViewClick(event) {
   if (event.target.closest("[data-clear]")) {
-    state.query = ""
+    state.queries[listKey()] = ""
     const search = document.querySelector("#search")
     if (search) {
       search.value = ""
@@ -100,11 +122,11 @@ function onViewClick(event) {
     answer(answerButton.dataset.answer === "correct")
     return
   }
-  if (state.view === "cards" && state.phase === "front") reveal()
+  if (isPractice() && state.phase === "front") reveal()
 }
 
 function onKeydown(event) {
-  if (event.target.closest("input, textarea") || state.view !== "cards") return
+  if (event.target.closest("input, textarea") || !isPractice()) return
   const onControl = Boolean(event.target.closest("a, button"))
   if (state.phase === "front" && (event.key === " " || event.key === "Enter")) {
     if (onControl) return
@@ -124,19 +146,32 @@ function onKeydown(event) {
 
 function render() {
   document.body.dataset.view = state.view
-  if (state.view === "words") {
+  markSection()
+  if (isPractice() && !cardInPool(state.card)) deal()
+  if (!isPractice()) {
+    const verbs = isVerbSection()
     nav.textContent = "Карточки"
-    nav.href = "#/"
-    document.title = "Слова — srb"
-    if (view.dataset.screen !== "words") mountWords()
+    nav.href = verbs ? "#/verbs" : "#/"
+    document.title = verbs ? "Глаголы — srb" : "Слова — srb"
+    if (view.dataset.screen !== state.view) mountWords()
     paintWords()
     return
   }
-  nav.textContent = "Слова"
-  nav.href = "#/words"
-  document.title = "srb"
-  view.dataset.screen = "cards"
+  nav.textContent = isVerbSection() ? "Список" : "Слова"
+  nav.href = isVerbSection() ? "#/verbs/words" : "#/words"
+  document.title = isVerbSection() ? "Глаголы — srb" : "srb"
+  view.dataset.screen = state.view
   paintCards()
+}
+
+function markSection() {
+  const verbs = isVerbSection()
+  sectionAll.setAttribute("aria-current", verbs ? "false" : "page")
+  sectionVerbs.setAttribute("aria-current", verbs ? "page" : "false")
+}
+
+function listKey() {
+  return isVerbSection() ? "verbs" : "words"
 }
 
 function paintCards() {
@@ -200,21 +235,24 @@ function announcement(word, revealed, direction) {
 }
 
 function deckLine() {
-  const size = learningDeck(dictionary, state.store.stats).length
-  if (size >= dictionary.length) return ""
-  return `<p class="deck">${size} в колоде</p>`
+  const source = activePool()
+  const size = learningDeck(source, state.store.stats).length
+  const name = isVerbSection() ? "Глаголы" : ""
+  if (size >= source.length) return name ? `<p class="deck">${name}</p>` : ""
+  return `<p class="deck">${name ? `${name} · ` : ""}${size} в колоде</p>`
 }
 
 function mountWords() {
-  view.dataset.screen = "words"
+  const verbs = isVerbSection()
+  view.dataset.screen = state.view
   view.innerHTML = `
     <section class="words">
       <div class="words-head">
-        <h1>Слова</h1>
-        <p class="lede" id="lede">Сначала те, что запоминаются хуже.</p>
+        <h1>${verbs ? "Глаголы" : "Слова"}</h1>
+        <p class="lede" id="lede">${verbs ? "Только глаголы. Сначала те, что запоминаются хуже." : "Сначала те, что запоминаются хуже."}</p>
         <div class="search-row">
           <label class="sr-only" for="search">Поиск по словарю</label>
-          <input id="search" type="search" enterkeyhint="search" placeholder="Поиск" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" value="${esc(state.query)}">
+          <input id="search" type="search" enterkeyhint="search" placeholder="Поиск" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" value="${esc(state.queries[listKey()])}">
           <button type="button" class="clear" data-clear hidden>Стереть</button>
         </div>
         <p class="count" id="count"></p>
@@ -223,7 +261,7 @@ function mountWords() {
     </section>
   `
   document.querySelector("#search").addEventListener("input", (event) => {
-    state.query = event.target.value
+    state.queries[listKey()] = event.target.value
     paintWords()
   })
 }
@@ -233,21 +271,24 @@ function paintWords() {
   const count = document.querySelector("#count")
   const clear = document.querySelector("[data-clear]")
   if (!list || !count || !clear) return
-  const query = state.query.trim()
-  const items = dictionary
-    .filter((word) => matchesQuery(word, state.query))
+  const source = activePool()
+  const query = state.queries[listKey()].trim()
+  const items = source
+    .filter((word) => matchesQuery(word, state.queries[listKey()]))
     .sort((a, b) => compareWords(a, b, state.store.stats))
   clear.hidden = query.length === 0
   const lede = document.querySelector("#lede")
   if (lede && !query) {
-    const size = learningDeck(dictionary, state.store.stats).length
-    lede.textContent = size < dictionary.length
-      ? `Сначала те, что запоминаются хуже. В карточках сейчас ${size}.`
-      : "Сначала те, что запоминаются хуже."
+    const size = learningDeck(source, state.store.stats).length
+    const nouns = isVerbSection() ? "Только глаголы. " : ""
+    lede.textContent = size < source.length
+      ? `${nouns}Сначала те, что запоминаются хуже. В карточках сейчас ${size}.`
+      : `${nouns}Сначала те, что запоминаются хуже.`
   }
+  const noun = isVerbSection() ? "глаголов" : "слов"
   count.textContent = query
-    ? `${items.length} из ${dictionary.length}`
-    : `${dictionary.length} слов`
+    ? `${items.length} из ${source.length}`
+    : `${source.length} ${noun}`
   if (!items.length) {
     list.innerHTML = `<li class="empty">Ничего не нашлось</li>`
     return
