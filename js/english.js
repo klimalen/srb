@@ -3113,5 +3113,29 @@ export const english = [
     "english": "I'd rather...",
     "russian": "Я бы предпочла...",
     "added": 1
+  },
+  {
+    "id": "w650418d9",
+    "english": "Execute",
+    "russian": "выполнять, исполнять",
+    "added": 2
+  },
+  {
+    "id": "w2c7181dd",
+    "english": "Expectations",
+    "russian": "ожидания",
+    "added": 2
+  },
+  {
+    "id": "w59bc14cb",
+    "english": "Eventually",
+    "russian": "в конце концов, со временем",
+    "added": 2
+  },
+  {
+    "id": "wf982c719",
+    "english": "Leverage",
+    "russian": "использовать, задействовать",
+    "added": 2
   }
 ]

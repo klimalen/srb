@@ -785,3 +785,10 @@ At least… — По крайней мере…
 To some extent… — В некоторой степени…
 I’d rather… — Я бы предпочла…
 I’ll take care of it. — Я этим займусь.
+
+Добавлено 2
+
+Execute — выполнять, исполнять
+Expectations — ожидания
+Eventually — в конце концов, со временем
+Leverage — использовать, задействовать

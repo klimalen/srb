@@ -3,8 +3,8 @@
 
 Lines look like «Adjust — корректировать». A repeated English phrase keeps
 its first place and absorbs a new translation only when it adds meaning.
-The call-pattern section at the end is batch 1, so those frames enter the
-deck before the rest of the backlog.
+The call-pattern section is batch 1, and a later «Добавлено N» line starts
+batch N, so newer words enter the deck before the older backlog.
 """
 
 import csv
@@ -72,6 +72,12 @@ def parse_notes(text: str) -> list[dict]:
             continue
         if line.startswith(CONSTRUCTIONS):
             batch = 1
+            continue
+        if line.startswith("Добавлено "):
+            raw_batch = line.split(" ", 1)[1].strip()
+            if not raw_batch.isdigit():
+                raise SystemExit(f"партия должна быть числом: {line!r}")
+            batch = int(raw_batch)
             continue
         if SEPARATOR not in line:
             continue
