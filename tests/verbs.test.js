@@ -13,7 +13,7 @@ function card(serbian) {
 }
 
 test("the verb section is the verb cards already in the dictionary", () => {
-  assert.equal(verbs.length, 536)
+  assert.equal(verbs.length, 577)
   assert.ok(verbs.length < dictionary.length)
   assert.ok(verbs.every((entry) => dictionary.some((word) => word.id === entry.id)))
   for (const serbian of [
@@ -30,6 +30,8 @@ test("the verb section is the verb cards already in the dictionary", () => {
     "Preselila sam se.",
     "Volim te.",
     "Nisam išla.",
+    "stizati",
+    "Dogovorili smo se.",
   ]) {
     assert.equal(isVerb(card(serbian)), true, serbian)
   }
@@ -49,6 +51,8 @@ test("nouns, adjectives and full sentences stay out of the verb section", () => 
     "Kupila sam mnogo stvari.",
     "Šetam svaki dan.",
     "Bio je avgust.",
+    "vesti",
+    "pokušaj",
   ]) {
     assert.equal(isVerb(card(serbian)), false, serbian)
   }
