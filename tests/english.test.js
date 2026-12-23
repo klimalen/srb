@@ -11,7 +11,7 @@ function card(englishText) {
 }
 
 test("the English module is its own deck of the lesson notes", () => {
-  assert.equal(english.length, 624)
+  assert.equal(english.length, 626)
   const ids = new Set(english.map((entry) => entry.id))
   assert.equal(ids.size, english.length)
   const serbianIds = new Set(dictionary.map((entry) => entry.id))
@@ -37,6 +37,10 @@ test("the English module is its own deck of the lesson notes", () => {
   assert.equal(card("Extant").added, 3)
   assert.equal(card("Fable").russian, "басня, вымысел")
   assert.equal(card("Fable").added, 4)
+  assert.equal(card("Expand").russian, "расширять, расширяться")
+  assert.equal(card("Expand").added, 5)
+  assert.equal(card("Expose").russian, "раскрывать, подвергать воздействию")
+  assert.equal(card("Expose").added, 5)
   assert.equal(card("Rarely").russian, "редко")
   assert.equal(english.filter((entry) => entry.english === "Rarely").length, 1)
   assert.equal(english.filter((entry) => entry.english === "Cover").length, 1)

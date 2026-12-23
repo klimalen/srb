@@ -3155,5 +3155,17 @@ export const english = [
     "english": "Fable",
     "russian": "басня, вымысел",
     "added": 4
+  },
+  {
+    "id": "wf8c9a102",
+    "english": "Expand",
+    "russian": "расширять, расширяться",
+    "added": 5
+  },
+  {
+    "id": "w91ff85b9",
+    "english": "Expose",
+    "russian": "раскрывать, подвергать воздействию",
+    "added": 5
   }
 ]
