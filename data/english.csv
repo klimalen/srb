@@ -1,0 +1,618 @@
+Английский,Перевод на русский,Добавлено
+Adjust,"корректировать, настраивать, подстраивать",0
+Propose,"предлагать, выдвигать предложение",0
+Suggest,"предлагать идею, советовать",0
+Adapt,"адаптироваться, приспосабливаться",0
+Adopt,"перенимать, принимать, внедрять",0
+Change,менять,0
+Improve,улучшать,0
+Correct,исправлять,0
+Modify,"видоизменять, модифицировать",0
+Implement,"реализовывать, внедрять",0
+Add,добавлять,0
+Adjust the schedule,скорректировать расписание,0
+Adjust the settings,скорректировать настройки,0
+Adjust my behavior,скорректировать своё поведение,0
+Adjust my attitude,изменить своё отношение,0
+Adjust my approach,скорректировать свой подход,0
+Adjust to the situation,адаптироваться к ситуации,0
+Work on myself,работать над собой,0
+Change myself,изменить себя,0
+Correct myself,"поправить себя, исправить свою ошибку",0
+Propose a solution,предложить решение,0
+Suggest an idea,предложить идею,0
+Add a new feature,добавить новую функциональность,0
+Implement a new feature,реализовать новую функциональность,0
+Improve a feature,улучшить функциональность,0
+Average,"средний, среднее значение, обычный",0
+Medium,средний по размеру или уровню,0
+On average,в среднем,0
+Above average,выше среднего,0
+Below average,ниже среднего,0
+Average salary,средняя зарплата,0
+Average age,средний возраст,0
+Average price,средняя цена,0
+Average speed,средняя скорость,0
+Medium size,средний размер,0
+Medium difficulty,средний уровень сложности,0
+Branch,ветка,0
+Feature,"функция, функциональность",0
+Create a branch,создать ветку,0
+Switch to a branch,переключиться на ветку,0
+Merge branches,объединить ветки,0
+Delete a branch,удалить ветку,0
+Push changes,отправить изменения,0
+Commit changes,зафиксировать изменения,0
+Implement a feature,реализовать функциональность,0
+Fix a bug,исправить баг,0
+Fix an issue,исправить проблему,0
+I created my first branch on GitHub.,Я создала свою первую ветку на GitHub.,0
+I've just created my first branch.,Я только что создала свою первую ветку.,0
+Observe,"наблюдать, замечать, соблюдать",0
+Watch,"смотреть, следить",0
+Notice,замечать / заметить,0
+Monitor,"отслеживать, контролировать",0
+Observation,наблюдение,0
+Observer,наблюдатель,0
+Observable,наблюдаемый,0
+Observability,наблюдаемость,0
+Pattern,"закономерность, шаблон",0
+Observe user behavior,наблюдать за поведением пользователей,0
+Observe the rules,соблюдать правила,0
+Observe safety regulations,соблюдать правила безопасности,0
+Notice some changes,заметить некоторые изменения,0
+Observe an unusual pattern,заметить необычную закономерность,0
+Curiosity,любопытство,0
+Curious,"любопытный, заинтересованный",0
+Wonder,"интересоваться, задаваться вопросом",0
+Understand,понимать,0
+Figure out,"разобраться, выяснить / разобраться самостоятельно",0
+Find out,"выяснить, узнать",0
+Realise / Realize,"осознавать, понимать",0
+Just out of curiosity,чисто из интереса,0
+Just curious,просто интересно,0
+I'm just curious,мне просто интересно,0
+Just wondering,просто стало интересно,0
+Just asking,просто спрашиваю,0
+Just wanted to know,просто хотела узнать,0
+Out of curiosity,из любопытства,0
+Just for fun,ради развлечения,0
+For my own interest,для собственного интереса,0
+For learning purposes,в учебных целях,0
+To understand how it works,"чтобы понять, как это работает",0
+Just to see how it works,"просто посмотреть, как это работает",0
+To figure out how it works,"чтобы разобраться, как это работает",0
+To get a better understanding,чтобы лучше понять,0
+In order to,для того чтобы,1
+Placeholder,"заглушка, заполнитель",0
+Placeholder text,текст-заполнитель,0
+Placeholder image,временное изображение,0
+Placeholder value,временное значение,0
+Placeholder component,компонент-заглушка,0
+Actual data,реальные данные,0
+Replace,заменять,0
+Interim,"временный, промежуточный, переходный",0
+Temporary,временный,0
+Intermediate,"промежуточный, среднего уровня",0
+Meanwhile,тем временем,0
+For now,пока что,0
+In the interim,"тем временем, пока что",0
+Interim solution,временное решение,0
+Interim results,промежуточные результаты,0
+Interim report,промежуточный отчёт,0
+Interim agreement,временное соглашение,0
+Interim manager,временно исполняющий обязанности руководителя,0
+Temporary solution,временное решение,0
+This is just a placeholder.,Это просто заглушка.,0
+We can use this as an interim solution.,Мы можем использовать это как временное решение.,0
+Freeze,зависать,0
+Lag,"подтормаживать, работать с задержкой",0
+Hang,"зависать, переставать отвечать",0
+Unresponsive,"не отвечающий, не реагирующий",0
+Slow,медленный,0
+Performance,производительность,0
+Issue,проблема,0
+Bug,ошибка в программе,0
+Occasionally,время от времени,0
+Sometimes,иногда,0
+It freezes sometimes.,Иногда подвисает.,0
+It sometimes lags.,Иногда подтормаживает.,0
+It occasionally hangs.,Время от времени зависает.,0
+It becomes unresponsive.,Перестаёт реагировать.,0
+It's a bit slow sometimes.,Иногда немного медленно работает.,0
+Advice,"совет, советы",0
+Advise,советовать,0
+Advisor / Adviser,"советник, консультант",0
+Tip,"практический совет, подсказка",0
+Suggestion,"предложение, идея",0
+Recommendation,рекомендация,0
+Guidance,"наставление, руководство",0
+Some advice,несколько советов,0
+A piece of advice,один совет,0
+Give advice,давать советы,0
+Any suggestions?,Есть какие-нибудь предложения?,0
+Thanks for the tips!,Спасибо за советы!,0
+I appreciate your advice.,Я ценю твои советы.,0
+Do you have any advice for me?,У тебя есть какие-нибудь советы для меня?,0
+Agree,соглашаться,0
+Support,поддерживать,0
+Agreement,"согласие, соглашение",0
+Reasonable,"разумный, обоснованный",0
+Approach,подход,0
+Solution,решение,0
+I agree.,Я согласна.,0
+I totally agree.,Я полностью согласна.,0
+I definitely agree.,Я однозначно согласна.,0
+I couldn't agree more.,Полностью разделяю твоё мнение.,0
+I think so too.,Я тоже так думаю.,0
+I support this idea.,Я поддерживаю эту идею.,0
+I'm all for it.,Я полностью за.,0
+I'm on board.,"Я за, я поддерживаю предложение.",0
+I'm with you on this.,Я поддерживаю тебя в этом вопросе.,0
+I'm for it.,Я за.,0
+It makes sense.,Это имеет смысл.,0
+That makes sense.,"Да, логично.",0
+That makes perfect sense.,Это абсолютно логично.,0
+That sounds reasonable.,Звучит разумно.,0
+I see your point.,Я понимаю твою точку зрения.,0
+That's a good point.,Хорошее замечание.,0
+I agree to some extent.,Я согласна в некоторой степени.,0
+I agree with this approach.,Я согласна с этим подходом.,0
+I'm on board with this solution.,Я поддерживаю это решение.,0
+That works for me.,Меня это устраивает.,0
+That's right.,Всё верно.,0
+That's correct.,Это правильно.,0
+Possible,возможный,0
+Possibly,возможно,0
+Probably,"скорее всего, да (в ответ на вопрос)",0
+Perhaps,возможно,0
+Maybe,может быть,0
+Likely,вероятный,0
+Most likely,скорее всего,0
+Unlikely,маловероятно,0
+Definitely,"точно, определённо",0
+Certainly,"безусловно, несомненно",0
+Absolutely,абсолютно / безусловно,0
+Exactly,"именно, в точности / именно, точно",0
+For sure,"точно, наверняка",0
+Without a doubt,без сомнений,0
+It will be possible.,Это будет возможно.,0
+Will it be possible?,Будет ли это возможно?,0
+It should be possible.,"Скорее всего, это будет возможно.",0
+It might be possible.,"Возможно, это получится.",0
+Would it be possible?,Можно ли было бы?,0
+Will we be able to do it?,Сможем ли мы это сделать?,0
+If possible,если возможно,0
+When it's possible,когда это будет возможно,0
+Probably not,"скорее всего, нет",0
+I'm 100% sure.,Я уверена на 100%.,0
+I'm absolutely certain.,Я абсолютно уверена.,0
+Are you sure?,Ты уверена?,0
+It will definitely work.,Это точно сработает.,0
+We should probably discuss it first.,"Наверное, нам стоит сначала это обсудить.",0
+Decline,"отклонять, отказываться, снижаться",0
+Reject,"отклонять, отвергать",0
+Refuse,отказываться,0
+Deny,"отказывать, отрицать",0
+Accept,принимать,0
+Approve,одобрять,0
+Approval,одобрение,0
+Increase,"увеличивать, увеличение",0
+Decrease,"уменьшать, уменьшение",0
+Reduce,"сокращать, уменьшать",0
+Decline an invitation,отклонить приглашение,0
+Decline an offer,отказаться от предложения,0
+Decline a request,отклонить запрос,0
+Politely decline,вежливо отказаться,0
+Payment declined,платёж отклонён,0
+Access denied,доступ запрещён,0
+A decline in quality,снижение качества,0
+Performance has declined.,Производительность снизилась.,0
+Reject the input,отклонить введённые данные,0
+Mostly,"в основном, преимущественно",0
+Mainly,главным образом,0
+Generally,"в целом, как правило",0
+Usually,обычно,0
+Almost,почти,0
+Entirely,"целиком, полностью",0
+Completely,полностью,0
+Partially,частично,0
+Especially,особенно,0
+Always,всегда,0
+Rarely,редко,0
+Frequently,часто,0
+Most of the time,большую часть времени,0
+Almost always,почти всегда,0
+Mostly done,по большей части сделано,0
+Mostly ready,практически готово,0
+Mostly positive,преимущественно положительный,0
+To some extent,в некоторой степени,1
+In general,в целом,0
+I mostly understand how it works.,"Я по большей части понимаю, как это работает.",0
+Amount,"количество, объём, сумма",0
+Number,"число, количество",0
+Quantity,количество,0
+Volume,объём,0
+Total,"общий, итоговый",0
+Significant,значительный,0
+Effort,усилие,0
+Approximately,приблизительно,0
+Amount of money,сумма денег,0
+Amount of time,количество времени,0
+Amount of work,объём работы,0
+Amount of data,объём данных,0
+Amount of traffic,объём трафика,0
+Total amount,общая сумма,0
+A large amount of information,большое количество информации,0
+A significant amount of time,значительное количество времени,0
+A small amount of effort,небольшое количество усилий,0
+Number of tasks,количество задач,0
+Number of users,количество пользователей,0
+Number of requests,количество запросов,0
+Amount of duplicate code,объём дублирующегося кода,0
+Amount to,"составлять, равняться, сводиться к чему-либо",0
+Cover,"покрывать, охватывать, обсуждать, подменять",0
+Coverage,покрытие,0
+Test coverage,тестовое покрытие,0
+Code coverage,покрытие кода тестами,0
+Edge case,граничный случай,0
+Scenario,сценарий,0
+Expense,расход,0
+Cost,"стоимость, затраты",0
+Cover a topic,рассмотреть тему,0
+Cover all scenarios,покрыть все сценарии,0
+Cover the costs,покрыть расходы,0
+Cover the expenses,оплатить расходы,0
+Cover for someone,"подменить, подстраховать кого-либо",0
+Cover letter,сопроводительное письмо,0
+I've got it covered.,"Я этим займусь, всё под контролем.",0
+We've covered everything.,Мы всё обсудили.,0
+What did we cover yesterday?,Что мы обсуждали вчера?,0
+It's already covered.,Это уже учтено.,0
+Is there anything else we need to cover?,"Есть ли ещё что-нибудь, что нам нужно обсудить?",0
+Actually,"на самом деле, вообще-то",0
+Basically,"по сути, в принципе",0
+In fact,"фактически, на самом деле",0
+Currently,в настоящее время,0
+Relevant,"актуальный, имеющий отношение к теме",0
+Up to date,"актуальный, обновлённый",0
+At the moment,на данный момент / В данный момент...,1
+Right now,прямо сейчас,0
+Quite,"довольно, достаточно",0
+Really,действительно,0
+"Actually, I have a question.","Вообще-то, у меня есть вопрос.",0
+"Actually, that's not what I meant.",На самом деле я не это имела в виду.,0
+That's actually a good point.,Это действительно хорошее замечание.,0
+It's actually quite simple.,На самом деле это довольно просто.,0
+As far as I know,насколько я знаю,1
+Review,"проверка, обзор, ревью; проверять / проверять, анализировать",0
+Reviewer,проверяющий,0
+Feedback,обратная связь,0
+Under review,"на рассмотрении, на ревью",0
+Currently under review,сейчас на ревью,0
+Send for review,отправить на ревью,0
+Wait for feedback,ждать обратную связь,0
+Wait for approval,ждать одобрения,0
+Take care of something,"заняться чем-либо, позаботиться о чём-либо",0
+Oleg is currently reviewing it.,Сейчас Олег это ревьюит.,0
+It's currently under review by Oleg.,Сейчас это на ревью у Олега.,0
+I've sent it to Oleg for review.,Я отправила это Олегу на ревью.,0
+I'm waiting for Oleg's review.,Я жду ревью от Олега.,0
+I haven't received any feedback yet.,Я пока не получила обратную связь.,0
+I'll take care of it.,Я этим займусь.,1
+Already,уже,0
+Yet,"ещё, пока, уже (в вопросах)",0
+Still,всё ещё,0
+Just,"только что, просто",0
+Not yet,"пока нет, ещё нет",0
+So far,"пока что, до настоящего момента",0
+I've already finished.,Я уже закончила.,0
+I haven't finished yet.,Я ещё не закончила.,0
+Have you finished yet?,Ты уже закончила?,0
+Have you already finished?,Ты уже закончила? (С удивлением или ожиданием положительного ответа.),0
+I'm still working on it.,Я всё ещё над этим работаю.,0
+I've just finished.,Я только что закончила.,0
+It's not ready yet.,Это пока не готово.,0
+It's already available.,Это уже доступно.,0
+I already know.,Я уже знаю.,0
+I've already sent it for review.,Я уже отправила это на ревью.,0
+I've already taken care of it.,Я уже всё уладила.,0
+Brief,краткий,0
+Briefly,"кратко, вкратце",0
+Short,короткий,0
+Overview,обзор,0
+Summary,"краткое изложение, резюме",0
+Summarize,"кратко изложить, подытожить",0
+Explain,объяснять,0
+Discuss,обсуждать,0
+Brief overview,краткий обзор,0
+Give a brief overview,дать краткий обзор,0
+Briefly explain,кратко объяснить,0
+Briefly talk about it,коротко рассказать об этом,0
+Summarize it,кратко изложить суть,0
+Let me briefly explain.,Позвольте мне коротко объяснить.,0
+I'd like to briefly talk about it.,Я хотела бы коротко рассказать об этом.,0
+Charge,"взимать плату, заряжать, обвинять",0
+Charged,"начислена плата, списаны деньги, заряженный",0
+Free of charge,бесплатно,0
+Additional charge,дополнительная плата,0
+Service charge,плата за обслуживание,0
+Fully charged,полностью заряженный,0
+In charge of,ответственный за что-либо,0
+Take charge,взять руководство или ответственность на себя,0
+I've been charged twice.,С меня дважды списали деньги.,0
+You won't be charged.,С вас не спишут деньги.,0
+How much was I charged?,Сколько с меня списали?,0
+Who's in charge of this feature?,Кто отвечает за эту функциональность?,0
+I'm in charge of this task.,Я отвечаю за эту задачу.,0
+Restrict,ограничивать,0
+Restricting,"ограничение, ограничивая",0
+Restricted,ограниченный,0
+Restriction,ограничение,0
+Restrictive,ограничительный,0
+Limit,"ограничивать, предел",0
+Prevent,предотвращать,0
+Block,блокировать,0
+Access,доступ,0
+Permission,"разрешение, право доступа",0
+Unauthorized,несанкционированный,0
+Restricting access,ограничение доступа,0
+Restricting functionality,ограничение функциональности,0
+Restricting user permissions,ограничение прав пользователей,0
+Restricting the number of requests,ограничение количества запросов,0
+Unauthorized access,несанкционированный доступ,0
+Are there any restrictions?,Есть ли какие-нибудь ограничения?,0
+"Currently, there are no restrictions.",В настоящее время ограничений нет.,0
+Border,"граница, рамка",0
+Boundary,"граница, предел",0
+Edge,край,0
+Inside,внутри,0
+Outside,"снаружи, за пределами",0
+Within,в пределах,0
+Across,"через, поперёк",0
+On the border,на границе,0
+Across the border,через границу,0
+Within the borders,в пределах границ,0
+Inside the border,внутри рамки,0
+Outside the border,за пределами рамки,0
+Border color,цвет рамки,0
+Border radius,скругление углов,0
+Border width,толщина рамки,0
+Without a border,без рамки,0
+Priority,приоритет,0
+Prioritize,"расставлять приоритеты, отдавать приоритет",0
+Prioritization,приоритизация,0
+High priority,высокий приоритет,0
+Low priority,низкий приоритет,0
+Top priority,наивысший приоритет,0
+Current priority,текущий приоритет,0
+Set priorities,расставить приоритеты,0
+Change priorities,изменить приоритеты,0
+Take priority over,иметь приоритет над чем-либо,0
+Postpone,отложить,0
+What's the priority of this task?,Какой приоритет у этой задачи?,0
+Which task should I prioritize?,Какой задаче мне следует отдать приоритет?,0
+This is not a priority right now.,Сейчас это не в приоритете.,0
+Bullshit,"чушь, бред, херня (грубое выражение)",0
+BS,сокращение от bullshit,0
+Nonsense,"чушь, бессмыслица",0
+Rubbish,"ерунда, чепуха",0
+Ridiculous,"нелепый, абсурдный",0
+Convince,убеждать,0
+Convinced,убеждённый,0
+Against,"против, в сравнении с, на соответствие",0
+That's bullshit!,Это полная чушь!,0
+Don't bullshit me.,Не вешай мне лапшу на уши.,0
+Cut the bullshit.,Хватит нести чушь.,0
+I don't buy it.,Я в это не верю.,0
+That doesn't make sense.,В этом нет смысла.,0
+That's not true.,Это неправда.,0
+I'm not convinced.,Меня это не убеждает.,0
+I'm against this idea.,Я против этой идеи.,0
+I'm not against it.,Я не против.,0
+I have nothing against it.,Я ничего не имею против.,0
+It's against the rules.,Это против правил.,0
+I don't think that's a reasonable approach.,"Не думаю, что это разумный подход.",0
+Consider,"рассматривать, обдумывать, учитывать",0
+Considering,"учитывая, принимая во внимание",0
+Consideration,"рассмотрение, обдумывание",0
+Evaluate,оценивать,0
+Reconsider,пересматривать принятое решение,0
+Option,вариант,0
+Circumstances,обстоятельства,0
+Resources,ресурсы,0
+Limited resources,ограниченные ресурсы,0
+Take into account,принимать во внимание,0
+Take into consideration,принимать во внимание,0
+Keep in mind,иметь в виду,0
+Considering the circumstances,учитывая обстоятельства,0
+Considering the current situation,учитывая текущую ситуацию,0
+Considering the amount of work,учитывая объём работы,0
+Considering the current priorities,учитывая текущие приоритеты,0
+It's worth considering.,Стоит это рассмотреть.,1
+I'm considering this option.,Я рассматриваю этот вариант.,0
+Have you considered this approach?,Ты рассматривала такой подход?,0
+I'll take it into consideration.,Я приму это во внимание.,0
+Require,требовать,0
+Required,"обязательный, требуемый",0
+Requirement,требование,0
+Requirements,требования,0
+Necessary,необходимый,0
+Mandatory,строго обязательный,0
+Optional,необязательный,0
+Recommended,рекомендуемый,0
+Additional,дополнительный,0
+Clarify,"уточнять, прояснять",0
+Required field,обязательное поле,0
+Required information,необходимая информация,0
+Required permissions,необходимые права доступа,0
+Required changes,необходимые изменения,0
+Required skills,необходимые навыки,0
+Additional testing,дополнительное тестирование,0
+Meet the requirements,соответствовать требованиям,0
+Clarify the requirements,уточнить требования,0
+No action required,никаких действий не требуется,0
+Is it required?,Это обязательно?,0
+Is it really necessary?,Это действительно необходимо?,0
+It's not required at the moment.,На данный момент это не требуется.,0
+Does this feature meet the requirements?,Эта функциональность соответствует требованиям?,0
+Validate,проверять на соответствие,0
+Validation,"валидация, проверка",0
+Compare,сравнивать,0
+Comparison,сравнение,0
+Actual,фактический,0
+Expected,ожидаемый,0
+Environment,"окружение, среда",0
+Production environment,рабочее окружение,0
+Schema,схема,0
+Protection,защита,0
+Protect,защищать,0
+Check against the requirements,проверить на соответствие требованиям,0
+Validate against the schema,проверить на соответствие схеме,0
+Actual results,фактические результаты,0
+Expected results,ожидаемые результаты,0
+Compare actual results against expected results,сравнить фактические результаты с ожидаемыми,0
+Run tests against the production environment,запустить тесты в production-окружении,0
+Protection against errors,защита от ошибок,0
+Protect against unauthorized access,защищать от несанкционированного доступа,0
+Realised / Realized,"осознала, поняла",0
+Recognise / Recognize,"распознавать, узнавать",0
+Suddenly,внезапно,0
+Finally,наконец,0
+Mistake,ошибка,0
+I've just realised something.,Я только что кое-что поняла.,0
+I realised my mistake.,Я осознала свою ошибку.,0
+I didn't realise that.,"Я этого не осознавала, не знала.",0
+I realised that I was wrong.,"Я поняла, что ошибалась.",0
+I've finally figured it out.,Я наконец разобралась.,0
+Adoption,"внедрение, принятие, освоение",0
+Adaptation,адаптация,0
+Interact,взаимодействовать,0
+Interaction,взаимодействие,0
+Interactive,интерактивный,0
+Engagement,вовлечённость,0
+Usage,использование,0
+Rate,"показатель, уровень, коэффициент",0
+Component,компонент,0
+Interface,интерфейс,0
+User adoption,освоение продукта пользователями,0
+Feature adoption,использование новой функциональности пользователями,0
+Technology adoption,внедрение технологии,0
+Adoption rate,уровень принятия или использования продукта,0
+User interaction,взаимодействие с пользователем,0
+Human interaction,взаимодействие между людьми,0
+User engagement,вовлечённость пользователей,0
+Interaction between components,взаимодействие между компонентами,0
+Interact with each other,взаимодействовать друг с другом,0
+Adopt a new approach,принять новый подход,0
+Adapt to a new approach,адаптироваться к новому подходу,0
+Concern,"обеспокоенность, опасение",0
+Worry,"беспокойство, переживание",0
+Anxiety,"тревога, тревожность",0
+Anxious,"тревожный, испытывающий беспокойство",0
+Concerned,обеспокоенный,0
+Worried,"взволнованный, обеспокоенный",0
+Experience,"опыт, пережитое событие",0
+Distress,сильное душевное переживание,0
+I'm worried.,Я переживаю.,0
+I'm concerned about it.,Я обеспокоена этим.,0
+I'm a bit anxious.,Я немного тревожусь.,0
+Don't worry.,Не переживай.,0
+There's nothing to worry about.,Не о чем переживать.,0
+I'm worried for no reason.,Я переживаю без причины.,0
+I have some concerns.,У меня есть некоторые опасения.,0
+My main concern is performance.,Меня больше всего беспокоит производительность.,0
+I have some concerns about this approach.,У меня есть некоторые опасения по поводу этого подхода.,0
+Rethink,переосмысливать,0
+Redesign,менять дизайн,0
+Rework,перерабатывать,0
+Revise,пересматривать и корректировать,0
+Entire,"весь, целый",0
+Review the entire page,проверить всю страницу,0
+Rethink the approach,переосмыслить подход,0
+Redesign the page,изменить дизайн страницы,0
+Rework the functionality,переработать функциональность,0
+Revise the solution,пересмотреть и скорректировать решение,0
+We need to completely rethink this page.,Нам нужно полностью переосмыслить эту страницу.,0
+We need to rework this entire page.,Нам нужно полностью переработать эту страницу.,0
+We need to completely rethink how this page works.,"Нам нужно полностью пересмотреть то, как работает эта страница.",0
+Again,"опять, снова, ещё раз",0
+Once again,"ещё раз, вновь",0
+One more time,ещё один раз,0
+Over and over again,снова и снова,0
+All over again,"заново, с самого начала",0
+Yet again,в очередной раз,0
+Face an issue,столкнуться с проблемой,0
+It happened again.,Это опять произошло.,0
+I'll check it again.,Я проверю это ещё раз.,0
+Could you explain it again?,Можешь объяснить это ещё раз?,0
+I'm facing the same issue again.,Я опять столкнулась с той же проблемой.,0
+We need to start all over again.,Нам нужно начать всё заново.,0
+At least,"как минимум, по крайней мере, хотя бы",1
+At most,как максимум,0
+Least,наименьший,0
+List,список,0
+Last,последний,0
+More than,больше чем,0
+Less than,меньше чем,0
+At least once,хотя бы один раз,0
+At least for now,"по крайней мере, пока",0
+At least two days,как минимум два дня,0
+At least we tried.,"По крайней мере, мы попытались.",0
+At least it works.,"По крайней мере, это работает.",0
+We should at least try.,Нам стоит хотя бы попробовать.,0
+Quality,качество,0
+High-quality,"качественный, высокого качества",0
+Poor-quality,некачественный,0
+Well,"хорошо, качественно",0
+Properly,"как следует, должным образом",0
+Thoroughly,"тщательно, основательно",0
+Effectively,эффективно,0
+Professionally,профессионально,0
+Effective,эффективный,0
+Efficiency,эффективность,0
+Standard,"стандарт, уровень",0
+Quality assurance (QA),обеспечение качества,0
+To a high standard,на высоком уровне,0
+High-quality work,качественная работа,0
+Do it properly,сделать это как следует,0
+Test it thoroughly,тщательно протестировать,0
+Work effectively,работать эффективно,0
+Deliver high-quality work,выполнять работу качественно,0
+I want to do it properly.,Я хочу сделать это качественно.,0
+We need to test it thoroughly.,Нам нужно тщательно это протестировать.,0
+I'd rather spend more time and do it properly.,"Я бы предпочла потратить больше времени, но сделать это качественно.",0
+Yes,да,0
+Yeah,да (неформально),0
+Yep,ага,0
+Sure,конечно,0
+Of course,разумеется,0
+I think so,"думаю, что да",0
+I believe so,"полагаю, что да",0
+I hope so,"надеюсь, что да",0
+Not really,не совсем,0
+Not necessarily,"необязательно, не факт",0
+No particular reason,без особой причины,0
+I suggest...,Я предлагаю...,1
+I propose...,"Я предлагаю, выдвигаю предложение...",1
+I'm considering...,Я рассматриваю возможность...,1
+Considering that...,"Учитывая, что...",1
+I assume that...,"Я предполагаю, что...",1
+I've noticed that...,"Я заметила, что...",1
+I've just realised that...,"Я только что поняла, что...",1
+"Actually, I think...",На самом деле я думаю...,1
+I'm trying to figure out...,Я пытаюсь разобраться...,1
+I'd like to clarify...,Я хотела бы уточнить...,1
+I'd like to briefly explain...,Я хотела бы кратко объяснить...,1
+I'm wondering if...,"Мне интересно, возможно ли...",1
+I'm concerned that...,"Я переживаю, что...",1
+I'm not convinced that...,"Я не уверена, что...",1
+We should probably...,"Наверное, нам стоит...",1
+We need to make sure that...,"Нам нужно убедиться, что...",1
+Would it be possible to...?,Можно ли было бы...?,1
+It might make sense to...,"Возможно, имеет смысл...",1
+The main concern is...,Основное опасение заключается в...,1
+My current priority is...,Мой текущий приоритет...,1
+For the time being...,"Пока что, на данный момент...",1
+In the meantime...,Тем временем...,1
+I'd rather...,Я бы предпочла...,1

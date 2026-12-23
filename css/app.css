@@ -85,20 +85,22 @@ input {
 
 .header {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
+  flex-direction: column;
   gap: 8px;
   min-height: 48px;
   margin-bottom: 8px;
 }
 
+.header-top,
 .header-tools {
   display: flex;
   align-items: center;
+  justify-content: space-between;
   gap: 8px;
   min-width: 0;
 }
 
+.modules,
 .sections {
   display: flex;
   padding: 3px;
@@ -107,6 +109,7 @@ input {
   background: color-mix(in srgb, var(--paper) 78%, transparent);
 }
 
+.modules a,
 .sections a {
   display: inline-flex;
   align-items: center;
@@ -121,6 +124,7 @@ input {
   white-space: nowrap;
 }
 
+.modules a[aria-current="page"],
 .sections a[aria-current="page"] {
   background: var(--olive);
   color: var(--on-olive);
@@ -136,6 +140,9 @@ input {
   letter-spacing: -0.03em;
   padding: 6px 2px;
 }
+
+body[data-module="en"] .sections { display: none; }
+body[data-module="en"] .header-tools { justify-content: flex-end; }
 
 .nav {
   display: inline-flex;
@@ -243,10 +250,12 @@ input {
 
 .prompt[data-size="lg"] { font-size: clamp(1.7rem, 6vw, 2.45rem); }
 .prompt[data-size="xl"] { font-size: clamp(1.35rem, 4.8vw, 1.9rem); }
+.prompt[data-size="xxl"] { font-size: clamp(1.12rem, 4.1vw, 1.55rem); }
 
 .line.is-answer { font-size: clamp(2rem, 7vw, 3.15rem); }
 .line.is-answer[data-size="lg"] { font-size: clamp(1.55rem, 5.4vw, 2.25rem); }
 .line.is-answer[data-size="xl"] { font-size: clamp(1.3rem, 4.4vw, 1.8rem); }
+.line.is-answer[data-size="xxl"] { font-size: clamp(1.08rem, 3.8vw, 1.45rem); }
 
 .line.is-known {
   color: var(--muted);
@@ -254,7 +263,8 @@ input {
 }
 
 .line.is-known[data-size="lg"],
-.line.is-known[data-size="xl"] {
+.line.is-known[data-size="xl"],
+.line.is-known[data-size="xxl"] {
   font-size: clamp(1.1rem, 3.6vw, 1.4rem);
 }
 
@@ -486,7 +496,9 @@ input {
 
 @media (hover: hover) {
   .nav:hover,
+  .modules a:hover,
   .sections a:hover { background: var(--paper); }
+  .modules a[aria-current="page"]:hover,
   .sections a[aria-current="page"]:hover { background: var(--olive-press); }
   .answer.correct:hover { background: var(--olive-press); }
   .answer.wrong:hover { background: color-mix(in srgb, var(--clay) 8%, transparent); }
@@ -501,6 +513,7 @@ input {
 
 @media (max-width: 360px) {
   .answer { font-size: 0.88rem; min-height: 80px; }
+  .modules a,
   .sections a { padding: 0 9px; font-size: 0.84rem; }
   .nav { padding: 0 12px; }
 }

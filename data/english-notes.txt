@@ -1,0 +1,787 @@
+1. Предложения, изменения и адаптация
+
+Adjust — корректировать, настраивать, подстраивать
+Propose — предлагать, выдвигать предложение
+Suggest — предлагать идею, советовать
+Adapt — адаптироваться, приспосабливаться
+Adopt — перенимать, принимать, внедрять
+Change — менять
+Improve — улучшать
+Correct — исправлять
+Modify — видоизменять, модифицировать
+Implement — реализовывать, внедрять
+Add — добавлять
+
+Adjust the schedule — скорректировать расписание
+Adjust the settings — скорректировать настройки
+Adjust my behavior — скорректировать своё поведение
+Adjust my attitude — изменить своё отношение
+Adjust my approach — скорректировать свой подход
+Adjust to the situation — адаптироваться к ситуации
+Work on myself — работать над собой
+Change myself — изменить себя
+Correct myself — поправить себя, исправить свою ошибку
+Propose a solution — предложить решение
+Suggest an idea — предложить идею
+Add a new feature — добавить новую функциональность
+Implement a new feature — реализовать новую функциональность
+Improve a feature — улучшить функциональность
+
+2. Средние показатели
+
+Average — средний, среднее значение, обычный
+Medium — средний по размеру или уровню
+On average — в среднем
+Above average — выше среднего
+Below average — ниже среднего
+Average salary — средняя зарплата
+Average age — средний возраст
+Average price — средняя цена
+Average speed — средняя скорость
+Medium size — средний размер
+Medium difficulty — средний уровень сложности
+
+3. GitHub и разработка
+
+Branch — ветка
+Feature — функция, функциональность
+Create a branch — создать ветку
+Switch to a branch — переключиться на ветку
+Merge branches — объединить ветки
+Delete a branch — удалить ветку
+Push changes — отправить изменения
+Commit changes — зафиксировать изменения
+Implement a feature — реализовать функциональность
+Fix a bug — исправить баг
+Fix an issue — исправить проблему
+
+I created my first branch on GitHub. — Я создала свою первую ветку на GitHub.
+I’ve just created my first branch. — Я только что создала свою первую ветку.
+
+4. Наблюдение и анализ
+
+Observe — наблюдать, замечать, соблюдать
+Watch — смотреть, следить
+Notice — замечать
+Monitor — отслеживать, контролировать
+Observation — наблюдение
+Observer — наблюдатель
+Observable — наблюдаемый
+Observability — наблюдаемость
+Pattern — закономерность, шаблон
+
+Observe user behavior — наблюдать за поведением пользователей
+Observe the rules — соблюдать правила
+Observe safety regulations — соблюдать правила безопасности
+Notice some changes — заметить некоторые изменения
+Observe an unusual pattern — заметить необычную закономерность
+
+5. Любопытство, интерес и понимание
+
+Curiosity — любопытство
+Curious — любопытный, заинтересованный
+Wonder — интересоваться, задаваться вопросом
+Understand — понимать
+Figure out — разобраться, выяснить
+Find out — выяснить, узнать
+Realise / Realize — осознавать, понимать
+
+Just out of curiosity — чисто из интереса
+Just curious — просто интересно
+I’m just curious — мне просто интересно
+Just wondering — просто стало интересно
+Just asking — просто спрашиваю
+Just wanted to know — просто хотела узнать
+Out of curiosity — из любопытства
+Just for fun — ради развлечения
+For my own interest — для собственного интереса
+For learning purposes — в учебных целях
+To understand how it works — чтобы понять, как это работает
+Just to see how it works — просто посмотреть, как это работает
+To figure out how it works — чтобы разобраться, как это работает
+To get a better understanding — чтобы лучше понять
+In order to — для того чтобы
+
+6. Заглушки и временные решения
+
+Placeholder — заглушка, заполнитель
+Placeholder text — текст-заполнитель
+Placeholder image — временное изображение
+Placeholder value — временное значение
+Placeholder component — компонент-заглушка
+Actual data — реальные данные
+Replace — заменять
+
+Interim — временный, промежуточный, переходный
+Temporary — временный
+Intermediate — промежуточный, среднего уровня
+Meanwhile — тем временем
+For now — пока что
+In the interim — тем временем, пока что
+
+Interim solution — временное решение
+Interim results — промежуточные результаты
+Interim report — промежуточный отчёт
+Interim agreement — временное соглашение
+Interim manager — временно исполняющий обязанности руководителя
+Temporary solution — временное решение
+
+This is just a placeholder. — Это просто заглушка.
+We can use this as an interim solution. — Мы можем использовать это как временное решение.
+
+7. Ошибки и производительность
+
+Freeze — зависать
+Lag — подтормаживать, работать с задержкой
+Hang — зависать, переставать отвечать
+Unresponsive — не отвечающий, не реагирующий
+Slow — медленный
+Performance — производительность
+Issue — проблема
+Bug — ошибка в программе
+Occasionally — время от времени
+Sometimes — иногда
+
+It freezes sometimes. — Иногда подвисает.
+It sometimes lags. — Иногда подтормаживает.
+It occasionally hangs. — Время от времени зависает.
+It becomes unresponsive. — Перестаёт реагировать.
+It’s a bit slow sometimes. — Иногда немного медленно работает.
+
+8. Советы и рекомендации
+
+Advice — совет, советы
+Advise — советовать
+Advisor / Adviser — советник, консультант
+Tip — практический совет, подсказка
+Suggestion — предложение, идея
+Recommendation — рекомендация
+Guidance — наставление, руководство
+
+Some advice — несколько советов
+A piece of advice — один совет
+Give advice — давать советы
+Any suggestions? — Есть какие-нибудь предложения?
+Thanks for the tips! — Спасибо за советы!
+I appreciate your advice. — Я ценю твои советы.
+Do you have any advice for me? — У тебя есть какие-нибудь советы для меня?
+
+9. Согласие и поддержка
+
+Agree — соглашаться
+Support — поддерживать
+Agreement — согласие, соглашение
+Reasonable — разумный, обоснованный
+Approach — подход
+Solution — решение
+
+I agree. — Я согласна.
+I totally agree. — Я полностью согласна.
+I definitely agree. — Я однозначно согласна.
+I couldn’t agree more. — Полностью разделяю твоё мнение.
+I think so too. — Я тоже так думаю.
+I support this idea. — Я поддерживаю эту идею.
+I’m all for it. — Я полностью за.
+I’m on board. — Я за, я поддерживаю предложение.
+I’m with you on this. — Я поддерживаю тебя в этом вопросе.
+I’m for it. — Я за.
+It makes sense. — Это имеет смысл.
+That makes sense. — Да, логично.
+That makes perfect sense. — Это абсолютно логично.
+That sounds reasonable. — Звучит разумно.
+I see your point. — Я понимаю твою точку зрения.
+That’s a good point. — Хорошее замечание.
+I agree to some extent. — Я согласна в некоторой степени.
+I agree with this approach. — Я согласна с этим подходом.
+I’m on board with this solution. — Я поддерживаю это решение.
+That works for me. — Меня это устраивает.
+That’s right. — Всё верно.
+That’s correct. — Это правильно.
+
+10. Возможность и степень уверенности
+
+Possible — возможный
+Possibly — возможно
+Probably — скорее всего, да (в ответ на вопрос)
+Perhaps — возможно
+Maybe — может быть
+Likely — вероятный
+Most likely — скорее всего
+Unlikely — маловероятно
+Definitely — точно, определённо
+Certainly — безусловно, несомненно
+Absolutely — абсолютно
+Exactly — именно, в точности
+For sure — точно, наверняка
+Without a doubt — без сомнений
+
+It will be possible. — Это будет возможно.
+Will it be possible? — Будет ли это возможно?
+It should be possible. — Скорее всего, это будет возможно.
+It might be possible. — Возможно, это получится.
+Would it be possible? — Можно ли было бы?
+Will we be able to do it? — Сможем ли мы это сделать?
+If possible — если возможно
+When it’s possible — когда это будет возможно
+Probably not — скорее всего, нет
+I’m 100% sure. — Я уверена на 100%.
+I’m absolutely certain. — Я абсолютно уверена.
+Are you sure? — Ты уверена?
+It will definitely work. — Это точно сработает.
+We should probably discuss it first. — Наверное, нам стоит сначала это обсудить.
+
+11. Отказ, отклонение и снижение
+
+Decline — отклонять, отказываться, снижаться
+Reject — отклонять, отвергать
+Refuse — отказываться
+Deny — отказывать, отрицать
+Accept — принимать
+Approve — одобрять
+Approval — одобрение
+Increase — увеличивать, увеличение
+Decrease — уменьшать, уменьшение
+Reduce — сокращать, уменьшать
+
+Decline an invitation — отклонить приглашение
+Decline an offer — отказаться от предложения
+Decline a request — отклонить запрос
+Politely decline — вежливо отказаться
+Payment declined — платёж отклонён
+Access denied — доступ запрещён
+A decline in quality — снижение качества
+Performance has declined. — Производительность снизилась.
+Reject the input — отклонить введённые данные
+
+12. Частота, степень и обобщение
+
+Mostly — в основном, преимущественно
+Mainly — главным образом
+Generally — в целом, как правило
+Usually — обычно
+Almost — почти
+Entirely — полностью
+Completely — полностью
+Partially — частично
+Especially — особенно
+Occasionally — время от времени
+Sometimes — иногда
+Always — всегда
+Rarely — редко
+Frequently — часто
+
+Most of the time — большую часть времени
+Almost always — почти всегда
+Mostly done — по большей части сделано
+Mostly ready — практически готово
+Mostly positive — преимущественно положительный
+To some extent — в некоторой степени
+In general — в целом
+
+I mostly understand how it works. — Я по большей части понимаю, как это работает.
+
+13. Количество и объём
+
+Amount — количество, объём, сумма
+Number — число, количество
+Quantity — количество
+Volume — объём
+Total — общий, итоговый
+Significant — значительный
+Effort — усилие
+Approximately — приблизительно
+
+Amount of money — сумма денег
+Amount of time — количество времени
+Amount of work — объём работы
+Amount of data — объём данных
+Amount of traffic — объём трафика
+Total amount — общая сумма
+A large amount of information — большое количество информации
+A significant amount of time — значительное количество времени
+A small amount of effort — небольшое количество усилий
+Number of tasks — количество задач
+Number of users — количество пользователей
+Number of requests — количество запросов
+Amount of duplicate code — объём дублирующегося кода
+Amount to — составлять, равняться, сводиться к чему-либо
+
+14. Покрытие, обсуждение и ответственность
+
+Cover — покрывать, охватывать, обсуждать, подменять
+Coverage — покрытие
+Test coverage — тестовое покрытие
+Code coverage — покрытие кода тестами
+Edge case — граничный случай
+Scenario — сценарий
+Expense — расход
+Cost — стоимость, затраты
+
+Cover a topic — рассмотреть тему
+Cover all scenarios — покрыть все сценарии
+Cover the costs — покрыть расходы
+Cover the expenses — оплатить расходы
+Cover for someone — подменить, подстраховать кого-либо
+Cover letter — сопроводительное письмо
+I’ve got it covered. — Я этим займусь, всё под контролем.
+We’ve covered everything. — Мы всё обсудили.
+What did we cover yesterday? — Что мы обсуждали вчера?
+It’s already covered. — Это уже учтено.
+Is there anything else we need to cover? — Есть ли ещё что-нибудь, что нам нужно обсудить?
+
+15. Разговорные слова и уточнения
+
+Actually — на самом деле, вообще-то
+Basically — по сути, в принципе
+Exactly — именно, точно
+In fact — фактически, на самом деле
+Currently — в настоящее время
+Relevant — актуальный, имеющий отношение к теме
+Up to date — актуальный, обновлённый
+At the moment — на данный момент
+Right now — прямо сейчас
+Quite — довольно, достаточно
+Really — действительно
+
+Actually, I have a question. — Вообще-то, у меня есть вопрос.
+Actually, that’s not what I meant. — На самом деле я не это имела в виду.
+That’s actually a good point. — Это действительно хорошее замечание.
+It’s actually quite simple. — На самом деле это довольно просто.
+As far as I know — насколько я знаю.
+
+16. Ревью и обратная связь
+
+Review — проверка, обзор, ревью; проверять
+Reviewer — проверяющий
+Feedback — обратная связь
+Approval — одобрение
+Under review — на рассмотрении, на ревью
+Currently under review — сейчас на ревью
+Send for review — отправить на ревью
+Wait for feedback — ждать обратную связь
+Wait for approval — ждать одобрения
+Take care of something — заняться чем-либо, позаботиться о чём-либо
+
+Oleg is currently reviewing it. — Сейчас Олег это ревьюит.
+It’s currently under review by Oleg. — Сейчас это на ревью у Олега.
+I’ve sent it to Oleg for review. — Я отправила это Олегу на ревью.
+I’m waiting for Oleg’s review. — Я жду ревью от Олега.
+I haven’t received any feedback yet. — Я пока не получила обратную связь.
+I’ll take care of it. — Я этим займусь.
+
+17. Уже, ещё, пока, только что
+
+Already — уже
+Yet — ещё, пока, уже (в вопросах)
+Still — всё ещё
+Just — только что, просто
+Not yet — пока нет, ещё нет
+So far — пока что, до настоящего момента
+
+I’ve already finished. — Я уже закончила.
+I haven’t finished yet. — Я ещё не закончила.
+Have you finished yet? — Ты уже закончила?
+Have you already finished? — Ты уже закончила? (С удивлением или ожиданием положительного ответа.)
+I’m still working on it. — Я всё ещё над этим работаю.
+I’ve just finished. — Я только что закончила.
+It’s not ready yet. — Это пока не готово.
+It’s already available. — Это уже доступно.
+I already know. — Я уже знаю.
+I’ve already sent it for review. — Я уже отправила это на ревью.
+I’ve already taken care of it. — Я уже всё уладила.
+
+18. Краткое объяснение и обсуждение
+
+Brief — краткий
+Briefly — кратко, вкратце
+Short — короткий
+Overview — обзор
+Summary — краткое изложение, резюме
+Summarize — кратко изложить, подытожить
+Explain — объяснять
+Discuss — обсуждать
+
+Brief overview — краткий обзор
+Give a brief overview — дать краткий обзор
+Briefly explain — кратко объяснить
+Briefly talk about it — коротко рассказать об этом
+Summarize it — кратко изложить суть
+Let me briefly explain. — Позвольте мне коротко объяснить.
+I’d like to briefly talk about it. — Я хотела бы коротко рассказать об этом.
+
+19. Оплата, начисления и ответственность
+
+Charge — взимать плату, заряжать, обвинять
+Charged — начислена плата, списаны деньги, заряженный
+Free of charge — бесплатно
+Additional charge — дополнительная плата
+Service charge — плата за обслуживание
+Fully charged — полностью заряженный
+In charge of — ответственный за что-либо
+Take charge — взять руководство или ответственность на себя
+
+I’ve been charged twice. — С меня дважды списали деньги.
+You won’t be charged. — С вас не спишут деньги.
+How much was I charged? — Сколько с меня списали?
+Who’s in charge of this feature? — Кто отвечает за эту функциональность?
+I’m in charge of this task. — Я отвечаю за эту задачу.
+
+20. Ограничения и доступ
+
+Restrict — ограничивать
+Restricting — ограничение, ограничивая
+Restricted — ограниченный
+Restriction — ограничение
+Restrictive — ограничительный
+Limit — ограничивать, предел
+Prevent — предотвращать
+Block — блокировать
+Access — доступ
+Permission — разрешение, право доступа
+Unauthorized — несанкционированный
+
+Restricting access — ограничение доступа
+Restricting functionality — ограничение функциональности
+Restricting user permissions — ограничение прав пользователей
+Restricting the number of requests — ограничение количества запросов
+Unauthorized access — несанкционированный доступ
+Are there any restrictions? — Есть ли какие-нибудь ограничения?
+Currently, there are no restrictions. — В настоящее время ограничений нет.
+
+21. Границы и интерфейс
+
+Border — граница, рамка
+Boundary — граница, предел
+Edge — край
+Inside — внутри
+Outside — снаружи, за пределами
+Within — в пределах
+Across — через, поперёк
+
+On the border — на границе
+Across the border — через границу
+Within the borders — в пределах границ
+Inside the border — внутри рамки
+Outside the border — за пределами рамки
+Border color — цвет рамки
+Border radius — скругление углов
+Border width — толщина рамки
+Without a border — без рамки
+
+22. Приоритеты
+
+Priority — приоритет
+Prioritize — расставлять приоритеты, отдавать приоритет
+Prioritization — приоритизация
+High priority — высокий приоритет
+Low priority — низкий приоритет
+Top priority — наивысший приоритет
+Current priority — текущий приоритет
+Set priorities — расставить приоритеты
+Change priorities — изменить приоритеты
+Take priority over — иметь приоритет над чем-либо
+Postpone — отложить
+
+What’s the priority of this task? — Какой приоритет у этой задачи?
+Which task should I prioritize? — Какой задаче мне следует отдать приоритет?
+This is not a priority right now. — Сейчас это не в приоритете.
+
+23. Несогласие и сомнения
+
+Bullshit — чушь, бред, херня (грубое выражение)
+BS — сокращение от bullshit
+Nonsense — чушь, бессмыслица
+Rubbish — ерунда, чепуха
+Ridiculous — нелепый, абсурдный
+Convince — убеждать
+Convinced — убеждённый
+Against — против
+
+That’s bullshit! — Это полная чушь!
+Don’t bullshit me. — Не вешай мне лапшу на уши.
+Cut the bullshit. — Хватит нести чушь.
+I don’t buy it. — Я в это не верю.
+That doesn’t make sense. — В этом нет смысла.
+That’s not true. — Это неправда.
+I’m not convinced. — Меня это не убеждает.
+I’m against this idea. — Я против этой идеи.
+I’m not against it. — Я не против.
+I have nothing against it. — Я ничего не имею против.
+It’s against the rules. — Это против правил.
+I don’t think that’s a reasonable approach. — Не думаю, что это разумный подход.
+
+24. Рассмотрение вариантов и принятие решений
+
+Consider — рассматривать, обдумывать, учитывать
+Considering — учитывая, принимая во внимание
+Consideration — рассмотрение, обдумывание
+Evaluate — оценивать
+Reconsider — пересматривать решение
+Option — вариант
+Circumstances — обстоятельства
+Resources — ресурсы
+Limited resources — ограниченные ресурсы
+
+Take into account — принимать во внимание
+Take into consideration — принимать во внимание
+Keep in mind — иметь в виду
+Considering the circumstances — учитывая обстоятельства
+Considering the current situation — учитывая текущую ситуацию
+Considering the amount of work — учитывая объём работы
+Considering the current priorities — учитывая текущие приоритеты
+It’s worth considering. — Стоит это рассмотреть.
+I’m considering this option. — Я рассматриваю этот вариант.
+Have you considered this approach? — Ты рассматривала такой подход?
+I’ll take it into consideration. — Я приму это во внимание.
+
+25. Требования и необходимость
+
+Require — требовать
+Required — обязательный, требуемый
+Requirement — требование
+Requirements — требования
+Necessary — необходимый
+Mandatory — строго обязательный
+Optional — необязательный
+Recommended — рекомендуемый
+Additional — дополнительный
+Clarify — уточнять, прояснять
+
+Required field — обязательное поле
+Required information — необходимая информация
+Required permissions — необходимые права доступа
+Required changes — необходимые изменения
+Required skills — необходимые навыки
+Additional testing — дополнительное тестирование
+Meet the requirements — соответствовать требованиям
+Clarify the requirements — уточнить требования
+No action required — никаких действий не требуется
+
+Is it required? — Это обязательно?
+Is it really necessary? — Это действительно необходимо?
+It’s not required at the moment. — На данный момент это не требуется.
+Does this feature meet the requirements? — Эта функциональность соответствует требованиям?
+
+26. Сравнение, проверка и соответствие
+
+Against — против, в сравнении с, на соответствие
+Validate — проверять на соответствие
+Validation — валидация, проверка
+Compare — сравнивать
+Comparison — сравнение
+Actual — фактический
+Expected — ожидаемый
+Environment — окружение, среда
+Production environment — рабочее окружение
+Schema — схема
+Protection — защита
+Protect — защищать
+
+Check against the requirements — проверить на соответствие требованиям
+Validate against the schema — проверить на соответствие схеме
+Actual results — фактические результаты
+Expected results — ожидаемые результаты
+Compare actual results against expected results — сравнить фактические результаты с ожидаемыми
+Run tests against the production environment — запустить тесты в production-окружении
+Protection against errors — защита от ошибок
+Protect against unauthorized access — защищать от несанкционированного доступа
+
+27. Осознание и понимание
+
+Realise / Realize — осознавать
+Realised / Realized — осознала, поняла
+Understand — понимать
+Figure out — разобраться самостоятельно
+Notice — заметить
+Recognise / Recognize — распознавать, узнавать
+Suddenly — внезапно
+Finally — наконец
+Mistake — ошибка
+
+I’ve just realised something. — Я только что кое-что поняла.
+I realised my mistake. — Я осознала свою ошибку.
+I didn’t realise that. — Я этого не осознавала, не знала.
+I realised that I was wrong. — Я поняла, что ошибалась.
+I’ve finally figured it out. — Я наконец разобралась.
+
+28. Внедрение, взаимодействие и продуктовые метрики
+
+Adopt — принимать, перенимать, внедрять
+Adoption — внедрение, принятие, освоение
+Adapt — адаптироваться
+Adaptation — адаптация
+Interact — взаимодействовать
+Interaction — взаимодействие
+Interactive — интерактивный
+Engagement — вовлечённость
+Usage — использование
+Rate — показатель, уровень, коэффициент
+Component — компонент
+Interface — интерфейс
+
+User adoption — освоение продукта пользователями
+Feature adoption — использование новой функциональности пользователями
+Technology adoption — внедрение технологии
+Adoption rate — уровень принятия или использования продукта
+User interaction — взаимодействие с пользователем
+Human interaction — взаимодействие между людьми
+User engagement — вовлечённость пользователей
+Interaction between components — взаимодействие между компонентами
+Interact with each other — взаимодействовать друг с другом
+Adopt a new approach — принять новый подход
+Adapt to a new approach — адаптироваться к новому подходу
+
+29. Переживания и опасения
+
+Concern — обеспокоенность, опасение
+Worry — беспокойство, переживание
+Anxiety — тревога, тревожность
+Anxious — тревожный, испытывающий беспокойство
+Concerned — обеспокоенный
+Worried — взволнованный, обеспокоенный
+Experience — опыт, пережитое событие
+Distress — сильное душевное переживание
+
+I’m worried. — Я переживаю.
+I’m concerned about it. — Я обеспокоена этим.
+I’m a bit anxious. — Я немного тревожусь.
+Don’t worry. — Не переживай.
+There’s nothing to worry about. — Не о чем переживать.
+I’m worried for no reason. — Я переживаю без причины.
+I have some concerns. — У меня есть некоторые опасения.
+My main concern is performance. — Меня больше всего беспокоит производительность.
+I have some concerns about this approach. — У меня есть некоторые опасения по поводу этого подхода.
+
+30. Пересмотр и переработка
+
+Review — проверять, анализировать
+Rethink — переосмысливать
+Reconsider — пересматривать принятое решение
+Redesign — менять дизайн
+Rework — перерабатывать
+Revise — пересматривать и корректировать
+Entire — весь, целый
+Entirely — целиком, полностью
+Completely — полностью
+
+Review the entire page — проверить всю страницу
+Rethink the approach — переосмыслить подход
+Redesign the page — изменить дизайн страницы
+Rework the functionality — переработать функциональность
+Revise the solution — пересмотреть и скорректировать решение
+
+We need to completely rethink this page. — Нам нужно полностью переосмыслить эту страницу.
+We need to rework this entire page. — Нам нужно полностью переработать эту страницу.
+We need to completely rethink how this page works. — Нам нужно полностью пересмотреть то, как работает эта страница.
+
+31. Повторение
+
+Again — опять, снова, ещё раз
+Once again — ещё раз, вновь
+One more time — ещё один раз
+Over and over again — снова и снова
+All over again — заново, с самого начала
+Yet again — в очередной раз
+Face an issue — столкнуться с проблемой
+
+It happened again. — Это опять произошло.
+I’ll check it again. — Я проверю это ещё раз.
+Could you explain it again? — Можешь объяснить это ещё раз?
+I’m facing the same issue again. — Я опять столкнулась с той же проблемой.
+We need to start all over again. — Нам нужно начать всё заново.
+
+32. Минимум, максимум и приблизительность
+
+At least — как минимум, по крайней мере, хотя бы
+At most — как максимум
+Least — наименьший
+List — список
+Last — последний
+More than — больше чем
+Less than — меньше чем
+Approximately — приблизительно
+
+At least once — хотя бы один раз
+At least for now — по крайней мере, пока
+At least two days — как минимум два дня
+At least we tried. — По крайней мере, мы попытались.
+At least it works. — По крайней мере, это работает.
+We should at least try. — Нам стоит хотя бы попробовать.
+
+33. Качество и эффективность
+
+Quality — качество
+High-quality — качественный, высокого качества
+Poor-quality — некачественный
+Well — хорошо, качественно
+Properly — как следует, должным образом
+Thoroughly — тщательно, основательно
+Effectively — эффективно
+Professionally — профессионально
+Effective — эффективный
+Efficiency — эффективность
+Standard — стандарт, уровень
+Quality assurance (QA) — обеспечение качества
+
+To a high standard — на высоком уровне
+High-quality work — качественная работа
+Do it properly — сделать это как следует
+Test it thoroughly — тщательно протестировать
+Work effectively — работать эффективно
+Deliver high-quality work — выполнять работу качественно
+
+I want to do it properly. — Я хочу сделать это качественно.
+We need to test it thoroughly. — Нам нужно тщательно это протестировать.
+I’d rather spend more time and do it properly. — Я бы предпочла потратить больше времени, но сделать это качественно.
+
+34. Короткие разговорные ответы
+
+Yes — да
+Yeah — да (неформально)
+Yep — ага
+Sure — конечно
+Of course — разумеется
+Absolutely — безусловно
+Definitely — определённо
+Exactly — именно
+Certainly — несомненно
+I think so — думаю, что да
+I believe so — полагаю, что да
+I hope so — надеюсь, что да
+Probably not — скорее всего, нет
+Not really — не совсем
+Not necessarily — необязательно, не факт
+No particular reason — без особой причины
+
+Самые полезные конструкции для твоих рабочих созвонов
+
+I suggest… — Я предлагаю…
+I propose… — Я предлагаю, выдвигаю предложение…
+I’m considering… — Я рассматриваю возможность…
+Considering that… — Учитывая, что…
+I assume that… — Я предполагаю, что…
+As far as I know… — Насколько я знаю…
+I’ve noticed that… — Я заметила, что…
+I’ve just realised that… — Я только что поняла, что…
+Actually, I think… — На самом деле я думаю…
+I’m trying to figure out… — Я пытаюсь разобраться…
+I’d like to clarify… — Я хотела бы уточнить…
+I’d like to briefly explain… — Я хотела бы кратко объяснить…
+I’m wondering if… — Мне интересно, возможно ли…
+I’m concerned that… — Я переживаю, что…
+I’m not convinced that… — Я не уверена, что…
+We should probably… — Наверное, нам стоит…
+We need to make sure that… — Нам нужно убедиться, что…
+Would it be possible to…? — Можно ли было бы…?
+It might make sense to… — Возможно, имеет смысл…
+It’s worth considering… — Стоит рассмотреть…
+The main concern is… — Основное опасение заключается в…
+My current priority is… — Мой текущий приоритет…
+In order to… — Для того чтобы…
+For the time being… — Пока что, на данный момент…
+In the meantime… — Тем временем…
+At the moment… — В данный момент…
+At least… — По крайней мере…
+To some extent… — В некоторой степени…
+I’d rather… — Я бы предпочла…
+I’ll take care of it. — Я этим займусь.

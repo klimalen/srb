@@ -136,6 +136,7 @@ export function applyAnswer(stat, isCorrect) {
 
 export function promptSize(text) {
   const length = String(text).length
+  if (length > 64) return "xxl"
   if (length > 26) return "xl"
   if (length > 12) return "lg"
   return "md"
@@ -162,7 +163,7 @@ export function compareWords(a, b, stats) {
     return sa.correct - sb.correct
   }
 
-  const byName = a.serbian.localeCompare(b.serbian, "sr")
+  const byName = termOf(a).localeCompare(termOf(b), a.english ? "en" : "sr")
   if (byName !== 0) return byName
   return a.id.localeCompare(b.id)
 }
@@ -175,11 +176,15 @@ export function fold(text) {
     .replace(/đ/g, "dj")
 }
 
+export function termOf(word) {
+  return word.english || word.serbian || ""
+}
+
 export function matchesQuery(word, query) {
   const needle = fold(query).trim()
   if (!needle) return true
-  return [word.serbian, word.transcription, word.russian].some((field) =>
-    fold(field).includes(needle),
+  return [termOf(word), word.transcription, word.russian].some((field) =>
+    field && fold(field).includes(needle),
   )
 }
 

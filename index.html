@@ -8,7 +8,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <meta name="description" content="Повторение сербских слов. Карточки без аккаунта: статистика остаётся в этом браузере.">
+  <meta name="description" content="Повторение сербских и английских слов. Карточки без аккаунта: статистика остаётся в этом браузере.">
   <title>srb</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,9 +19,15 @@
 <body>
   <div class="app">
     <header class="header">
-      <a class="logo" href="#/">srb</a>
+      <div class="header-top">
+        <a class="logo" id="logo" href="#/">srb</a>
+        <nav class="modules" aria-label="Язык">
+          <a id="module-sr" href="#/">Сербский</a>
+          <a id="module-en" href="#/en">Английский</a>
+        </nav>
+      </div>
       <div class="header-tools">
-        <nav class="sections" aria-label="Раздел">
+        <nav class="sections" id="sections" aria-label="Раздел">
           <a id="section-all" href="#/">Все</a>
           <a id="section-verbs" href="#/verbs">Глаголы</a>
         </nav>
