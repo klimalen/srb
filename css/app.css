@@ -87,8 +87,43 @@ input {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 8px;
   min-height: 48px;
   margin-bottom: 8px;
+}
+
+.header-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.sections {
+  display: flex;
+  padding: 3px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--paper) 78%, transparent);
+}
+
+.sections a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  padding: 0 12px;
+  border-radius: 999px;
+  text-decoration: none;
+  color: inherit;
+  font-weight: 700;
+  font-size: 0.92rem;
+  white-space: nowrap;
+}
+
+.sections a[aria-current="page"] {
+  background: var(--olive);
+  color: var(--on-olive);
 }
 
 .logo {
@@ -450,7 +485,9 @@ input {
 }
 
 @media (hover: hover) {
-  .nav:hover { background: var(--paper); }
+  .nav:hover,
+  .sections a:hover { background: var(--paper); }
+  .sections a[aria-current="page"]:hover { background: var(--olive-press); }
   .answer.correct:hover { background: var(--olive-press); }
   .answer.wrong:hover { background: color-mix(in srgb, var(--clay) 8%, transparent); }
   .clear:hover { color: var(--ink); }
@@ -464,4 +501,6 @@ input {
 
 @media (max-width: 360px) {
   .answer { font-size: 0.88rem; min-height: 80px; }
+  .sections a { padding: 0 9px; font-size: 0.84rem; }
+  .nav { padding: 0 12px; }
 }
