@@ -3149,5 +3149,11 @@ export const english = [
     "english": "Extant",
     "russian": "существующий, сохранившийся",
     "added": 3
+  },
+  {
+    "id": "wedad1b99",
+    "english": "Fable",
+    "russian": "басня, вымысел",
+    "added": 4
   }
 ]
