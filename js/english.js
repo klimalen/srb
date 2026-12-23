@@ -3143,5 +3143,11 @@ export const english = [
     "english": "Constantly",
     "russian": "постоянно",
     "added": 2
+  },
+  {
+    "id": "w9fc740a8",
+    "english": "Extant",
+    "russian": "существующий, сохранившийся",
+    "added": 3
   }
 ]
