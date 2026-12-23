@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "test": "node --test tests/*.test.js",
-    "dictionary": "python3 scripts/build-dictionary.py"
+    "dictionary": "python3 scripts/build-dictionary.py",
+    "english": "python3 scripts/build-english.py"
   }
 }
