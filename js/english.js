@@ -3143,5 +3143,41 @@ export const english = [
     "english": "Constantly",
     "russian": "постоянно",
     "added": 2
+  },
+  {
+    "id": "w9fc740a8",
+    "english": "Extant",
+    "russian": "существующий, сохранившийся",
+    "added": 3
+  },
+  {
+    "id": "wedad1b99",
+    "english": "Fable",
+    "russian": "басня, вымысел",
+    "added": 4
+  },
+  {
+    "id": "wf8c9a102",
+    "english": "Expand",
+    "russian": "расширять, расширяться",
+    "added": 5
+  },
+  {
+    "id": "w91ff85b9",
+    "english": "Expose",
+    "russian": "раскрывать, подвергать воздействию",
+    "added": 5
+  },
+  {
+    "id": "w86dff734",
+    "english": "Investigation",
+    "russian": "расследование, исследование",
+    "added": 6
+  },
+  {
+    "id": "w95f1bc07",
+    "english": "Claim",
+    "russian": "заявлять, утверждение, претензия",
+    "added": 6
   }
 ]
