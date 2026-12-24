@@ -3167,5 +3167,17 @@ export const english = [
     "english": "Expose",
     "russian": "раскрывать, подвергать воздействию",
     "added": 5
+  },
+  {
+    "id": "w86dff734",
+    "english": "Investigation",
+    "russian": "расследование, исследование",
+    "added": 6
+  },
+  {
+    "id": "w95f1bc07",
+    "english": "Claim",
+    "russian": "заявлять, утверждение, претензия",
+    "added": 6
   }
 ]
